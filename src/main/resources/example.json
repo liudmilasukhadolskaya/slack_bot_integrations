@@ -1,0 +1,7 @@
+{
+  "messages": [
+    { "channel": "test1", "text": "Hello from JSON message 1 ✅" },
+    { "channel": "test2", "text": "This is message 2 🚀" },
+    { "channel": "test3", "text": "Java automation test ✨" }
+  ]
+}
